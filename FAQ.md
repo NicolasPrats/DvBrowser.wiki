@@ -1,1 +1,41 @@
-WIP
+# Why is my debugger not halting at my breakpoint?
+
+Several factors may be contributing to this issue. Please check the following:
+
+## 1 - Dataverse Browser Mode
+
+Ensure you are in the correct mode in the Dataverse Browser. In the top right corner, select a mode that allows the interception of requests.
+![image](https://github.com/NicolasPrats/DvBrowser/assets/33152924/dddfde03-6284-4832-bc22-cbfce83f84d6)
+
+## 2 - Request Analysis
+
+Check the analysis status of your request in the right pane. If the icon next to your request is a question mark, your request is not supported. Hover over the request to obtain more information on the reason. In such cases, consider opening a ticket, providing details on your request and, if possible, instructions on reproducing it on a standard Dataverse/D365 instance.
+If the icon is a loop, it means that your request has been analysed.
+
+Example of an unsupported request:
+![image](https://github.com/NicolasPrats/DvBrowser/assets/33152924/6e7e19cb-e560-43e6-86d5-77ad798c6697)
+
+Example of an analyzed request:
+![image](https://github.com/NicolasPrats/DvBrowser/assets/33152924/06c77f74-ec55-40ed-acba-4f524cf0e16a)
+
+## 3 -  Plugins Detection
+Inspect the node of your request for plugin detection. Expand the node to reveal the SDK Message name linked to your request. Further expansion will display the plugin steps associated with this message.
+
+In the provided image, the POST request on contacts has been translated into a "CREATE Contact" request. Three steps are registered with this message: two in prevalidation and one in postoperation.
+![image](https://github.com/NicolasPrats/DvBrowser/assets/33152924/fe936faf-1e9e-442f-a481-22840f266098)
+
+If no steps are visible:
+1. Close the Dataverse Browser, reopen it, and select your environment. Ensure that a plugin assembly is selected.
+TODO Image
+2. Open the Plugin Registration Tool, connect to your environment, and confirm the existence of steps for your message and your assembly.
+
+## 4 Debugger attachment
+Ensure that the debugger is attached. Click on the bug icon in the top right corner
+![image](https://github.com/NicolasPrats/DvBrowser/assets/33152924/83b6d280-4b16-4148-8122-4c1a0903c5e3)
+. You should see the following popup displayed:
+![image](https://github.com/NicolasPrats/DvBrowser/assets/33152924/f9c5e0b5-2ade-488c-a602-77737dd37004)
+
+## 5 Troubleshoot Breakpoints in the Visual Studio Debugger
+Please refer to the article https://learn.microsoft.com/en-us/troubleshoot/developer/visualstudio/debuggers/troubleshooting-breakpoints.
+
+
