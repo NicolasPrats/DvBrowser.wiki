@@ -5,6 +5,7 @@ Several factors may be contributing to this issue. Please check the following:
 ## 1 - Dataverse Browser Mode
 
 Ensure you are in the correct mode in the Dataverse Browser. In the top right corner, select a mode that allows the interception of requests.
+
 ![image](https://github.com/NicolasPrats/DvBrowser/assets/33152924/dddfde03-6284-4832-bc22-cbfce83f84d6)
 
 ## 2 - Request Analysis
