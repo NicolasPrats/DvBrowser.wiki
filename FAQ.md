@@ -22,7 +22,7 @@ Example of an analyzed request:
 ## 3 - Plugins Detection
 Inspect the node of your request for plugin detection. Expand the node to reveal the SDK Message name linked to your request. Further expansion will display the plugin steps associated with this message.
 
-In the provided image, the POST request on contacts has been translated into a "CREATE Contact" request. Three steps are registered with this message: two in prevalidation and one in postoperation.
+In the below image, the POST request on contacts has been translated into a "CREATE Contact" request. Three steps are registered with this message: two in prevalidation and one in postoperation.
 ![image](https://github.com/NicolasPrats/DvBrowser/assets/33152924/fe936faf-1e9e-442f-a481-22840f266098)
 
 If no steps are visible:
