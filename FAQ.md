@@ -39,3 +39,5 @@ Ensure that the debugger is attached. Click on the bug icon in the top right cor
 Please refer to the article https://learn.microsoft.com/en-us/troubleshoot/developer/visualstudio/debuggers/troubleshooting-breakpoints.
 
 
+# Do you support Chrome Extensions?
+The Dataverse Browser relies on the CefSharp component, which, while excellent, does not support Chrome extensions. Implementing full support would entail a considerable amount of work. While there may be potential for the Dataverse Browser to support some basic extensions in the future, it will not be able to accommodate all extensions.
