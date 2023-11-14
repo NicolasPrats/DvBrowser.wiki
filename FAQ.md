@@ -18,7 +18,7 @@ Example of an unsupported request:
 Example of an analyzed request:
 ![image](https://github.com/NicolasPrats/DvBrowser/assets/33152924/06c77f74-ec55-40ed-acba-4f524cf0e16a)
 
-## 3 -  Plugins Detection
+## 3 - Plugins Detection
 Inspect the node of your request for plugin detection. Expand the node to reveal the SDK Message name linked to your request. Further expansion will display the plugin steps associated with this message.
 
 In the provided image, the POST request on contacts has been translated into a "CREATE Contact" request. Three steps are registered with this message: two in prevalidation and one in postoperation.
@@ -29,13 +29,13 @@ If no steps are visible:
 TODO Image
 2. Open the Plugin Registration Tool, connect to your environment, and confirm the existence of steps for your message and your assembly.
 
-## 4 Debugger attachment
+## 4 - Debugger attachment
 Ensure that the debugger is attached. Click on the bug icon in the top right corner
 ![image](https://github.com/NicolasPrats/DvBrowser/assets/33152924/83b6d280-4b16-4148-8122-4c1a0903c5e3)
 . You should see the following popup displayed:
 ![image](https://github.com/NicolasPrats/DvBrowser/assets/33152924/f9c5e0b5-2ade-488c-a602-77737dd37004)
 
-## 5 Troubleshoot Breakpoints in the Visual Studio Debugger
+## 5 - Troubleshoot Breakpoints in the Visual Studio Debugger
 Please refer to the article https://learn.microsoft.com/en-us/troubleshoot/developer/visualstudio/debuggers/troubleshooting-breakpoints.
 
 
