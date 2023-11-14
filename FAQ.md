@@ -29,6 +29,7 @@ If no steps are visible:
 1. Close the Dataverse Browser, reopen it, and select your environment. Ensure that a plugin assembly is selected.
 
 ![image](https://github.com/NicolasPrats/DvBrowser/assets/33152924/1321ffee-c552-4b7f-8df0-fce8a170f04b)
+
 2. Open the Plugin Registration Tool, connect to your environment, and confirm the existence of steps for your message and your assembly.
 
 ## 4 - Debugger attachment
