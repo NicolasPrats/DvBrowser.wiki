@@ -36,6 +36,7 @@ If no steps are visible:
 Ensure that the debugger is attached. Click on the bug icon in the top right corner
 ![image](https://github.com/NicolasPrats/DvBrowser/assets/33152924/83b6d280-4b16-4148-8122-4c1a0903c5e3)
 . You should see the following popup displayed:
+
 ![image](https://github.com/NicolasPrats/DvBrowser/assets/33152924/f9c5e0b5-2ade-488c-a602-77737dd37004)
 
 ## 5 - Troubleshoot Breakpoints in the Visual Studio Debugger
