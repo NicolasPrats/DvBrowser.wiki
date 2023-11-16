@@ -42,6 +42,9 @@ Ensure that the debugger is attached. Click on the bug icon in the top right cor
 ## 5 - Troubleshoot Breakpoints in the Visual Studio Debugger
 Please refer to the article https://learn.microsoft.com/en-us/troubleshoot/developer/visualstudio/debuggers/troubleshooting-breakpoints.
 
+# I am not able to debug my Custom API. I get an error message "Unable to parse: Resource not found for the segment 'NameOfMyCustomAPI'"
+Your Custom API is probably private. You need to set IsPrivate to false, publish your customizations and restart the Dataverse Browser. After having finished, you can revert the value to false.
+Please refer to the [custom api documentation](https://learn.microsoft.com/en-us/power-apps/developer/data-platform/custom-api#when-to-make-your-custom-api-private) for more information.
 
 # Do you support Chrome Extensions?
 The Dataverse Browser relies on the CefSharp component, which, while excellent, does not support Chrome extensions. Implementing full support would entail a considerable amount of work. While there may be potential for the Dataverse Browser to support some basic extensions in the future, it will not be able to accommodate all extensions.
