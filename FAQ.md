@@ -46,5 +46,18 @@ Please refer to the article https://learn.microsoft.com/en-us/troubleshoot/devel
 Your Custom API is probably private. You need to set IsPrivate to false, publish your customizations and restart the Dataverse Browser. After having finished, you can revert the value to false.
 Please refer to the [custom api documentation](https://learn.microsoft.com/en-us/power-apps/developer/data-platform/custom-api#when-to-make-your-custom-api-private) for more information.
 
+# When I modify the source code of my plugin while running the Dataverse Browser, I am not able to continue. Visual Studio says that I must stop the process and restart.
+
+This behavior may occur when the current frame of the stack trace is not that of the method being modified. For instance, in the screenshot below, the method is PrevalidationTaskCreate.Execute(), but the current frame is a GET() method in mscorlib.
+![image](https://github.com/NicolasPrats/DvBrowser/assets/33152924/edb008ad-31f6-4c33-ae8d-ce028e5b9648)
+
+
+In such situations, it is necessary to step through the code until returning to the current method. At that point, modification becomes possible. Subsequently, it is crucial to instruct Visual Studio on the next relevant instruction to execute.
+
+In the screenshot below, you can observe that the current frame of the stack trace corresponds to the method to be modified. Additionally, you may notice the change in highlighting color of the current line compared to the previous screenshot. In this situation, live edit can work.
+![image](https://github.com/NicolasPrats/DvBrowser/assets/33152924/ac668c82-4351-42b6-a351-0b1a4482f239)
+
+
+
 # Do you support Chrome Extensions?
 The Dataverse Browser relies on the CefSharp component, which, while excellent, does not support Chrome extensions. Implementing full support would entail a considerable amount of work. While there may be potential for the Dataverse Browser to support some basic extensions in the future, it will not be able to accommodate all extensions.
